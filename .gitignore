@@ -1,0 +1,47 @@
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.python-version
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment files
+.env
+.env.*
+
+# Generated warehouse layers and local state
+data/bronze/
+data/silver/
+data/gold/
+state/
+
+# Airflow runtime artifacts
+orchestration/airflow/airflow.db
+orchestration/airflow/airflow-webserver.pid
+orchestration/airflow/*.pid
+orchestration/airflow/logs/
+orchestration/airflow/webserver_config.py
+orchestration/airflow/standalone_admin_password.txt
+orchestration/airflow/*.cfg.bak
+
+# Streamlit / local app artifacts
+.streamlit/
+
+# Misc
+*.log
+*.tmp

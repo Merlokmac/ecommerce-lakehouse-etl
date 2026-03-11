@@ -1,0 +1,286 @@
+[2026-03-10 23:09:10 +0700] [78694] [INFO] Starting gunicorn 21.2.0
+[2026-03-10 23:09:10 +0700] [78694] [INFO] Listening at: http://[::]:8793 (78694)
+[2026-03-10 23:09:10 +0700] [78694] [INFO] Using worker: sync
+[2026-03-10 23:09:10 +0700] [78696] [INFO] Booting worker with pid: 78696
+[2026-03-10 23:09:10 +0700] [78699] [INFO] Booting worker with pid: 78699
+[2026-03-11 00:09:21 +0700] [78694] [CRITICAL] WORKER TIMEOUT (pid:78696)
+[2026-03-11 00:09:21 +0700] [78696] [INFO] Worker exiting (pid: 78696)
+[2026-03-11 00:09:22 +0700] [78694] [ERROR] Worker (pid:78696) exited with code 1
+[2026-03-11 00:09:22 +0700] [78694] [ERROR] Worker (pid:78696) exited with code 1.
+[2026-03-11 00:09:22 +0700] [81438] [INFO] Booting worker with pid: 81438
+[2026-03-11 01:31:08 +0700] [78694] [CRITICAL] WORKER TIMEOUT (pid:78699)
+[2026-03-11 01:31:08 +0700] [78694] [CRITICAL] WORKER TIMEOUT (pid:81438)
+[2026-03-11 01:31:08 +0700] [78699] [INFO] Worker exiting (pid: 78699)
+[2026-03-11 01:31:08 +0700] [81438] [INFO] Worker exiting (pid: 81438)
+[2026-03-11 01:31:09 +0700] [78694] [ERROR] Worker (pid:78699) exited with code 1
+[2026-03-11 01:31:09 +0700] [78694] [ERROR] Worker (pid:78699) exited with code 1.
+[2026-03-11 01:31:09 +0700] [78694] [ERROR] Worker (pid:81438) exited with code 1
+[2026-03-11 01:31:09 +0700] [78694] [ERROR] Worker (pid:81438) exited with code 1.
+[2026-03-11 03:19:12 +0700] [78694] [CRITICAL] WORKER TIMEOUT (pid:81451)
+[2026-03-11 03:19:12 +0700] [78694] [CRITICAL] WORKER TIMEOUT (pid:81452)
+[2026-03-11 03:19:13 +0700] [78694] [ERROR] Worker (pid:81451) was sent SIGABRT!
+[2026-03-11 03:19:13 +0700] [78694] [ERROR] Worker (pid:81452) was sent SIGABRT!
+[2026-03-11 04:04:25 +0700] [78694] [CRITICAL] WORKER TIMEOUT (pid:81473)
+[2026-03-11 04:04:25 +0700] [78694] [CRITICAL] WORKER TIMEOUT (pid:81474)
+[2026-03-11 04:04:25 +0700] [78694] [ERROR] Worker (pid:81473) was sent SIGABRT!
+[2026-03-11 04:04:25 +0700] [81515] [INFO] Booting worker with pid: 81515
+[2026-03-11 04:04:25 +0700] [78694] [ERROR] Worker (pid:81474) was sent SIGABRT!
+[2026-03-11 04:04:25 +0700] [81516] [INFO] Booting worker with pid: 81516
+[2026-03-11 05:56:47 +0700] [78694] [CRITICAL] WORKER TIMEOUT (pid:81515)
+[2026-03-11 05:56:47 +0700] [78694] [CRITICAL] WORKER TIMEOUT (pid:81516)
+[2026-03-11 05:56:47 +0700] [81515] [INFO] Worker exiting (pid: 81515)
+[2026-03-11 05:56:47 +0700] [81516] [INFO] Worker exiting (pid: 81516)
+[2026-03-11 05:56:48 +0700] [78694] [ERROR] Worker (pid:81515) exited with code 1
+[2026-03-11 05:56:48 +0700] [78694] [ERROR] Worker (pid:81515) exited with code 1.
+[2026-03-11 05:56:48 +0700] [78694] [ERROR] Worker (pid:81516) exited with code 1
+[2026-03-11 05:56:48 +0700] [78694] [ERROR] Worker (pid:81516) exited with code 1.
+[2026-03-11 05:56:48 +0700] [81534] [INFO] Booting worker with pid: 81534
+[2026-03-11 05:11:48 +0700] [81535] [INFO] Booting worker with pid: 81535
+[2026-03-11 06:09:59 +0700] [78694] [CRITICAL] WORKER TIMEOUT (pid:81534)
+[2026-03-11 06:09:59 +0700] [78694] [CRITICAL] WORKER TIMEOUT (pid:81535)
+[2026-03-11 06:09:59 +0700] [81534] [INFO] Worker exiting (pid: 81534)
+[2026-03-11 06:09:59 +0700] [81535] [INFO] Worker exiting (pid: 81535)
+[2026-03-11 06:09:59 +0700] [78694] [ERROR] Worker (pid:81535) exited with code 1
+[2026-03-11 06:09:59 +0700] [78694] [ERROR] Worker (pid:81535) exited with code 1.
+[2026-03-11 06:09:59 +0700] [78694] [ERROR] Worker (pid:81534) exited with code 1
+[2026-03-11 06:09:59 +0700] [78694] [ERROR] Worker (pid:81534) exited with code 1.
+[2026-03-11 06:09:59 +0700] [81557] [INFO] Booting worker with pid: 81557
+[2026-03-11 06:10:00 +0700] [81558] [INFO] Booting worker with pid: 81558
+[2026-03-11 06:30:39 +0700] [78694] [CRITICAL] WORKER TIMEOUT (pid:81557)
+[2026-03-11 06:30:39 +0700] [78694] [CRITICAL] WORKER TIMEOUT (pid:81558)
+[2026-03-11 06:30:39 +0700] [81558] [INFO] Worker exiting (pid: 81558)
+[2026-03-11 06:30:39 +0700] [81557] [INFO] Worker exiting (pid: 81557)
+[2026-03-11 06:30:39 +0700] [78694] [ERROR] Worker (pid:81557) exited with code 1
+[2026-03-11 06:30:39 +0700] [78694] [ERROR] Worker (pid:81557) exited with code 1.
+[2026-03-11 06:30:39 +0700] [78694] [ERROR] Worker (pid:81558) exited with code 1
+[2026-03-11 06:30:39 +0700] [78694] [ERROR] Worker (pid:81558) exited with code 1.
+[2026-03-11 06:30:39 +0700] [81752] [INFO] Booting worker with pid: 81752
+[2026-03-11 06:30:39 +0700] [81753] [INFO] Booting worker with pid: 81753
+[2026-03-11 06:52:54 +0700] [78694] [CRITICAL] WORKER TIMEOUT (pid:81752)
+[2026-03-11 06:52:54 +0700] [78694] [CRITICAL] WORKER TIMEOUT (pid:81753)
+[2026-03-11 06:52:54 +0700] [81752] [INFO] Worker exiting (pid: 81752)
+[2026-03-11 06:52:54 +0700] [81753] [INFO] Worker exiting (pid: 81753)
+[2026-03-11 06:52:55 +0700] [78694] [ERROR] Worker (pid:81753) exited with code 1
+[2026-03-11 06:52:55 +0700] [78694] [ERROR] Worker (pid:81753) exited with code 1.
+[2026-03-11 06:52:55 +0700] [78694] [ERROR] Worker (pid:81752) exited with code 1
+[2026-03-11 06:52:55 +0700] [78694] [ERROR] Worker (pid:81752) exited with code 1.
+[2026-03-11 06:52:55 +0700] [81765] [INFO] Booting worker with pid: 81765
+[2026-03-11 06:52:55 +0700] [81766] [INFO] Booting worker with pid: 81766
+[2026-03-11 08:22:29 +0700] [78694] [CRITICAL] WORKER TIMEOUT (pid:81765)
+[2026-03-11 08:22:29 +0700] [81765] [INFO] Worker exiting (pid: 81765)
+[2026-03-11 08:22:30 +0700] [78694] [ERROR] Worker (pid:81765) exited with code 1
+[2026-03-11 08:22:30 +0700] [78694] [ERROR] Worker (pid:81765) exited with code 1.
+[2026-03-11 08:22:30 +0700] [83159] [INFO] Booting worker with pid: 83159
+[2026-03-11 09:42:04 +0700] [78694] [CRITICAL] WORKER TIMEOUT (pid:81766)
+[2026-03-11 09:42:05 +0700] [78694] [CRITICAL] WORKER TIMEOUT (pid:83159)
+[2026-03-11 09:42:05 +0700] [81766] [INFO] Worker exiting (pid: 81766)
+[2026-03-11 09:42:05 +0700] [83159] [INFO] Worker exiting (pid: 83159)
+[2026-03-11 09:42:05 +0700] [78694] [ERROR] Worker (pid:83159) exited with code 1
+[2026-03-11 09:42:05 +0700] [78694] [ERROR] Worker (pid:83159) exited with code 1.
+[2026-03-11 09:42:05 +0700] [78694] [ERROR] Worker (pid:81766) exited with code 1
+[2026-03-11 09:42:05 +0700] [78694] [ERROR] Worker (pid:81766) exited with code 1.
+[2026-03-11 09:42:05 +0700] [83176] [INFO] Booting worker with pid: 83176
+[2026-03-11 09:42:05 +0700] [83177] [INFO] Booting worker with pid: 83177
+[2026-03-11 09:52:29 +0700] [78694] [CRITICAL] WORKER TIMEOUT (pid:83176)
+[2026-03-11 09:52:29 +0700] [78694] [CRITICAL] WORKER TIMEOUT (pid:83177)
+[2026-03-11 09:52:29 +0700] [83176] [INFO] Worker exiting (pid: 83176)
+[2026-03-11 09:52:29 +0700] [83177] [INFO] Worker exiting (pid: 83177)
+[2026-03-11 09:52:30 +0700] [78694] [ERROR] Worker (pid:83176) exited with code 1
+[2026-03-11 09:52:30 +0700] [78694] [ERROR] Worker (pid:83176) exited with code 1.
+[2026-03-11 09:52:30 +0700] [78694] [ERROR] Worker (pid:83177) exited with code 1
+[2026-03-11 09:52:30 +0700] [78694] [ERROR] Worker (pid:83177) exited with code 1.
+[2026-03-11 09:52:30 +0700] [83205] [INFO] Booting worker with pid: 83205
+[2026-03-11 09:53:00 +0700] [78694] [CRITICAL] WORKER TIMEOUT (pid:83206)
+[2026-03-11 09:53:00 +0700] [78694] [ERROR] Worker (pid:83206) was sent SIGABRT!
+[2026-03-11 09:53:00 +0700] [83221] [INFO] Booting worker with pid: 83221
+[2026-03-11 12:29:01 +0700] [78694] [CRITICAL] WORKER TIMEOUT (pid:83205)
+[2026-03-11 12:29:01 +0700] [78694] [CRITICAL] WORKER TIMEOUT (pid:83221)
+[2026-03-11 12:29:01 +0700] [83205] [INFO] Worker exiting (pid: 83205)
+[2026-03-11 12:29:01 +0700] [83221] [INFO] Worker exiting (pid: 83221)
+[2026-03-11 12:29:02 +0700] [78694] [ERROR] Worker (pid:83221) exited with code 1
+[2026-03-11 12:29:02 +0700] [78694] [ERROR] Worker (pid:83221) exited with code 1.
+[2026-03-11 12:29:02 +0700] [78694] [ERROR] Worker (pid:83205) exited with code 1
+[2026-03-11 12:29:02 +0700] [78694] [ERROR] Worker (pid:83205) exited with code 1.
+[2026-03-11 12:29:02 +0700] [84857] [INFO] Booting worker with pid: 84857
+[2026-03-11 12:29:02 +0700] [84860] [INFO] Booting worker with pid: 84860
+[2026-03-11 13:44:12 +0700] [78694] [CRITICAL] WORKER TIMEOUT (pid:84857)
+[2026-03-11 13:44:12 +0700] [78694] [CRITICAL] WORKER TIMEOUT (pid:84860)
+[2026-03-11 13:44:12 +0700] [84860] [INFO] Worker exiting (pid: 84860)
+[2026-03-11 13:44:12 +0700] [84857] [INFO] Worker exiting (pid: 84857)
+[2026-03-11 13:44:13 +0700] [78694] [ERROR] Worker (pid:84857) exited with code 1
+[2026-03-11 13:44:13 +0700] [78694] [ERROR] Worker (pid:84857) exited with code 1.
+[2026-03-11 13:44:13 +0700] [78694] [ERROR] Worker (pid:84860) exited with code 1
+[2026-03-11 13:44:13 +0700] [78694] [ERROR] Worker (pid:84860) exited with code 1.
+[2026-03-11 13:44:13 +0700] [84866] [INFO] Booting worker with pid: 84866
+[2026-03-11 13:44:13 +0700] [84868] [INFO] Booting worker with pid: 84868
+[2026-03-11 13:49:25 +0700] [78694] [CRITICAL] WORKER TIMEOUT (pid:84866)
+[2026-03-11 13:49:26 +0700] [78694] [CRITICAL] WORKER TIMEOUT (pid:84868)
+[2026-03-11 13:49:26 +0700] [84866] [INFO] Worker exiting (pid: 84866)
+[2026-03-11 13:49:26 +0700] [84868] [INFO] Worker exiting (pid: 84868)
+[2026-03-11 13:49:26 +0700] [78694] [ERROR] Worker (pid:84868) exited with code 1
+[2026-03-11 13:49:26 +0700] [78694] [ERROR] Worker (pid:84868) exited with code 1.
+[2026-03-11 13:49:26 +0700] [78694] [ERROR] Worker (pid:84866) exited with code 1
+[2026-03-11 13:49:26 +0700] [78694] [ERROR] Worker (pid:84866) exited with code 1.
+[2026-03-11 13:49:26 +0700] [84882] [INFO] Booting worker with pid: 84882
+[2026-03-11 13:49:26 +0700] [84884] [INFO] Booting worker with pid: 84884
+[2026-03-11 13:53:14 +0700] [78694] [CRITICAL] WORKER TIMEOUT (pid:84882)
+[2026-03-11 13:53:14 +0700] [78694] [CRITICAL] WORKER TIMEOUT (pid:84884)
+[2026-03-11 13:53:14 +0700] [84882] [INFO] Worker exiting (pid: 84882)
+[2026-03-11 13:53:14 +0700] [84884] [INFO] Worker exiting (pid: 84884)
+[2026-03-11 13:53:14 +0700] [78694] [ERROR] Worker (pid:84884) exited with code 1
+[2026-03-11 13:53:14 +0700] [78694] [ERROR] Worker (pid:84884) exited with code 1.
+[2026-03-11 13:53:14 +0700] [78694] [ERROR] Worker (pid:84882) exited with code 1
+[2026-03-11 13:53:14 +0700] [78694] [ERROR] Worker (pid:84882) exited with code 1.
+[2026-03-11 13:53:14 +0700] [84913] [INFO] Booting worker with pid: 84913
+[2026-03-11 13:53:14 +0700] [84914] [INFO] Booting worker with pid: 84914
+[2026-03-11 14:10:41 +0700] [78694] [CRITICAL] WORKER TIMEOUT (pid:84913)
+[2026-03-11 14:10:41 +0700] [78694] [CRITICAL] WORKER TIMEOUT (pid:84914)
+[2026-03-11 14:10:41 +0700] [84913] [INFO] Worker exiting (pid: 84913)
+[2026-03-11 14:10:41 +0700] [84914] [INFO] Worker exiting (pid: 84914)
+[2026-03-11 14:10:41 +0700] [78694] [ERROR] Worker (pid:84914) exited with code 1
+[2026-03-11 14:10:41 +0700] [78694] [ERROR] Worker (pid:84914) exited with code 1.
+[2026-03-11 14:10:41 +0700] [78694] [ERROR] Worker (pid:84913) exited with code 1
+[2026-03-11 14:10:41 +0700] [78694] [ERROR] Worker (pid:84913) exited with code 1.
+[2026-03-11 14:10:41 +0700] [84928] [INFO] Booting worker with pid: 84928
+[2026-03-11 14:10:41 +0700] [84929] [INFO] Booting worker with pid: 84929
+[2026-03-11 14:20:50 +0700] [78694] [CRITICAL] WORKER TIMEOUT (pid:84928)
+[2026-03-11 14:20:51 +0700] [78694] [CRITICAL] WORKER TIMEOUT (pid:84929)
+[2026-03-11 14:20:51 +0700] [84928] [INFO] Worker exiting (pid: 84928)
+[2026-03-11 14:20:51 +0700] [84929] [INFO] Worker exiting (pid: 84929)
+[2026-03-11 14:20:51 +0700] [78694] [ERROR] Worker (pid:84929) exited with code 1
+[2026-03-11 14:20:51 +0700] [78694] [ERROR] Worker (pid:84929) exited with code 1.
+[2026-03-11 14:20:51 +0700] [78694] [ERROR] Worker (pid:84928) exited with code 1
+[2026-03-11 14:20:51 +0700] [78694] [ERROR] Worker (pid:84928) exited with code 1.
+[2026-03-11 14:20:51 +0700] [84953] [INFO] Booting worker with pid: 84953
+[2026-03-11 14:20:51 +0700] [84955] [INFO] Booting worker with pid: 84955
+[2026-03-11 14:45:29 +0700] [78694] [CRITICAL] WORKER TIMEOUT (pid:84953)
+[2026-03-11 14:45:29 +0700] [78694] [CRITICAL] WORKER TIMEOUT (pid:84955)
+[2026-03-11 14:45:29 +0700] [84953] [INFO] Worker exiting (pid: 84953)
+[2026-03-11 14:45:29 +0700] [84955] [INFO] Worker exiting (pid: 84955)
+[2026-03-11 14:45:29 +0700] [78694] [ERROR] Worker (pid:84955) exited with code 1
+[2026-03-11 14:45:29 +0700] [78694] [ERROR] Worker (pid:84955) exited with code 1.
+[2026-03-11 14:45:29 +0700] [78694] [ERROR] Worker (pid:84953) exited with code 1
+[2026-03-11 14:45:29 +0700] [78694] [ERROR] Worker (pid:84953) exited with code 1.
+[2026-03-11 14:45:29 +0700] [85228] [INFO] Booting worker with pid: 85228
+[2026-03-11 14:45:29 +0700] [85230] [INFO] Booting worker with pid: 85230
+[2026-03-11 14:56:14 +0700] [78694] [CRITICAL] WORKER TIMEOUT (pid:85228)
+[2026-03-11 14:56:14 +0700] [78694] [CRITICAL] WORKER TIMEOUT (pid:85230)
+[2026-03-11 14:56:14 +0700] [85228] [INFO] Worker exiting (pid: 85228)
+[2026-03-11 14:56:14 +0700] [85230] [INFO] Worker exiting (pid: 85230)
+[2026-03-11 14:56:14 +0700] [78694] [ERROR] Worker (pid:85228) exited with code 1
+[2026-03-11 14:56:14 +0700] [78694] [ERROR] Worker (pid:85228) exited with code 1.
+[2026-03-11 14:56:14 +0700] [78694] [ERROR] Worker (pid:85230) exited with code 1
+[2026-03-11 14:56:14 +0700] [78694] [ERROR] Worker (pid:85230) exited with code 1.
+[2026-03-11 14:56:14 +0700] [85308] [INFO] Booting worker with pid: 85308
+[2026-03-11 14:56:44 +0700] [78694] [CRITICAL] WORKER TIMEOUT (pid:85309)
+[2026-03-11 14:56:44 +0700] [78694] [ERROR] Worker (pid:85309) was sent SIGABRT!
+[2026-03-11 14:56:44 +0700] [85332] [INFO] Booting worker with pid: 85332
+[2026-03-11 15:07:08 +0700] [78694] [CRITICAL] WORKER TIMEOUT (pid:85308)
+[2026-03-11 15:07:08 +0700] [78694] [CRITICAL] WORKER TIMEOUT (pid:85332)
+[2026-03-11 15:07:08 +0700] [85308] [INFO] Worker exiting (pid: 85308)
+[2026-03-11 15:07:08 +0700] [85332] [INFO] Worker exiting (pid: 85332)
+[2026-03-11 15:07:08 +0700] [78694] [ERROR] Worker (pid:85332) exited with code 1
+[2026-03-11 15:07:08 +0700] [78694] [ERROR] Worker (pid:85332) exited with code 1.
+[2026-03-11 15:07:08 +0700] [78694] [ERROR] Worker (pid:85308) exited with code 1
+[2026-03-11 15:07:08 +0700] [78694] [ERROR] Worker (pid:85308) exited with code 1.
+[2026-03-11 15:07:08 +0700] [85340] [INFO] Booting worker with pid: 85340
+[2026-03-11 15:07:08 +0700] [85341] [INFO] Booting worker with pid: 85341
+[2026-03-11 15:39:19 +0700] [78694] [CRITICAL] WORKER TIMEOUT (pid:85340)
+[2026-03-11 15:39:19 +0700] [78694] [CRITICAL] WORKER TIMEOUT (pid:85341)
+[2026-03-11 15:39:19 +0700] [85341] [INFO] Worker exiting (pid: 85341)
+[2026-03-11 15:39:19 +0700] [85340] [INFO] Worker exiting (pid: 85340)
+[2026-03-11 15:39:19 +0700] [78694] [ERROR] Worker (pid:85341) exited with code 1
+[2026-03-11 15:39:19 +0700] [78694] [ERROR] Worker (pid:85341) exited with code 1.
+[2026-03-11 15:39:19 +0700] [78694] [ERROR] Worker (pid:85340) exited with code 1
+[2026-03-11 15:39:19 +0700] [78694] [ERROR] Worker (pid:85340) exited with code 1.
+[2026-03-11 15:39:19 +0700] [85599] [INFO] Booting worker with pid: 85599
+[2026-03-11 15:39:19 +0700] [85601] [INFO] Booting worker with pid: 85601
+[2026-03-11 16:38:46 +0700] [78694] [CRITICAL] WORKER TIMEOUT (pid:85599)
+[2026-03-11 16:38:46 +0700] [78694] [CRITICAL] WORKER TIMEOUT (pid:85601)
+[2026-03-11 16:38:46 +0700] [85599] [INFO] Worker exiting (pid: 85599)
+[2026-03-11 16:38:46 +0700] [85601] [INFO] Worker exiting (pid: 85601)
+[2026-03-11 16:38:46 +0700] [78694] [ERROR] Worker (pid:85601) exited with code 1
+[2026-03-11 16:38:46 +0700] [78694] [ERROR] Worker (pid:85601) exited with code 1.
+[2026-03-11 16:38:46 +0700] [78694] [ERROR] Worker (pid:85599) exited with code 1
+[2026-03-11 16:38:46 +0700] [78694] [ERROR] Worker (pid:85599) exited with code 1.
+[2026-03-11 16:38:46 +0700] [85978] [INFO] Booting worker with pid: 85978
+[2026-03-11 16:37:38 +0700] [78694] [CRITICAL] WORKER TIMEOUT (pid:85978)
+[2026-03-11 16:37:38 +0700] [85978] [INFO] Worker exiting (pid: 85978)
+[2026-03-11 16:37:38 +0700] [78694] [ERROR] Worker (pid:85978) exited with code 1
+[2026-03-11 16:37:38 +0700] [78694] [ERROR] Worker (pid:85978) exited with code 1.
+[2026-03-11 16:37:38 +0700] [86001] [INFO] Booting worker with pid: 86001
+[2026-03-11 16:39:17 +0700] [78694] [CRITICAL] WORKER TIMEOUT (pid:85979)
+[2026-03-11 16:39:17 +0700] [78694] [ERROR] Worker (pid:85979) was sent SIGABRT!
+[2026-03-11 16:39:17 +0700] [86017] [INFO] Booting worker with pid: 86017
+[2026-03-11 17:04:16 +0700] [78694] [CRITICAL] WORKER TIMEOUT (pid:86001)
+[2026-03-11 17:04:16 +0700] [78694] [CRITICAL] WORKER TIMEOUT (pid:86017)
+[2026-03-11 17:04:16 +0700] [86001] [INFO] Worker exiting (pid: 86001)
+[2026-03-11 17:04:16 +0700] [86017] [INFO] Worker exiting (pid: 86017)
+[2026-03-11 17:04:16 +0700] [78694] [ERROR] Worker (pid:86017) exited with code 1
+[2026-03-11 17:04:16 +0700] [78694] [ERROR] Worker (pid:86017) exited with code 1.
+[2026-03-11 17:04:16 +0700] [78694] [ERROR] Worker (pid:86001) exited with code 1
+[2026-03-11 17:04:16 +0700] [78694] [ERROR] Worker (pid:86001) exited with code 1.
+[2026-03-11 17:04:16 +0700] [86203] [INFO] Booting worker with pid: 86203
+[2026-03-11 17:04:16 +0700] [86204] [INFO] Booting worker with pid: 86204
+[2026-03-11 17:27:54 +0700] [78694] [CRITICAL] WORKER TIMEOUT (pid:86203)
+[2026-03-11 17:27:54 +0700] [78694] [CRITICAL] WORKER TIMEOUT (pid:86204)
+[2026-03-11 17:27:54 +0700] [86203] [INFO] Worker exiting (pid: 86203)
+[2026-03-11 17:27:54 +0700] [86204] [INFO] Worker exiting (pid: 86204)
+[2026-03-11 17:27:55 +0700] [78694] [ERROR] Worker (pid:86203) exited with code 1
+[2026-03-11 17:27:55 +0700] [78694] [ERROR] Worker (pid:86203) exited with code 1.
+[2026-03-11 17:27:55 +0700] [78694] [ERROR] Worker (pid:86204) exited with code 1
+[2026-03-11 17:27:55 +0700] [78694] [ERROR] Worker (pid:86204) exited with code 1.
+[2026-03-11 17:27:55 +0700] [86223] [INFO] Booting worker with pid: 86223
+[2026-03-11 17:27:55 +0700] [86224] [INFO] Booting worker with pid: 86224
+[2026-03-11 18:06:35 +0700] [78694] [CRITICAL] WORKER TIMEOUT (pid:86223)
+[2026-03-11 18:06:35 +0700] [78694] [CRITICAL] WORKER TIMEOUT (pid:86224)
+[2026-03-11 18:06:35 +0700] [86223] [INFO] Worker exiting (pid: 86223)
+[2026-03-11 18:06:35 +0700] [86224] [INFO] Worker exiting (pid: 86224)
+[2026-03-11 18:06:36 +0700] [78694] [ERROR] Worker (pid:86224) exited with code 1
+[2026-03-11 18:06:36 +0700] [78694] [ERROR] Worker (pid:86224) exited with code 1.
+[2026-03-11 18:06:36 +0700] [78694] [ERROR] Worker (pid:86223) exited with code 1
+[2026-03-11 18:06:36 +0700] [78694] [ERROR] Worker (pid:86223) exited with code 1.
+[2026-03-11 18:06:36 +0700] [86234] [INFO] Booting worker with pid: 86234
+[2026-03-11 18:06:36 +0700] [86235] [INFO] Booting worker with pid: 86235
+[2026-03-11 18:59:18 +0700] [78694] [CRITICAL] WORKER TIMEOUT (pid:86234)
+[2026-03-11 18:59:19 +0700] [78694] [CRITICAL] WORKER TIMEOUT (pid:86235)
+[2026-03-11 18:59:19 +0700] [86234] [INFO] Worker exiting (pid: 86234)
+[2026-03-11 18:59:19 +0700] [86235] [INFO] Worker exiting (pid: 86235)
+[2026-03-11 18:59:19 +0700] [78694] [ERROR] Worker (pid:86235) exited with code 1
+[2026-03-11 18:59:19 +0700] [78694] [ERROR] Worker (pid:86235) exited with code 1.
+[2026-03-11 18:59:19 +0700] [78694] [ERROR] Worker (pid:86234) exited with code 1
+[2026-03-11 18:59:19 +0700] [78694] [ERROR] Worker (pid:86234) exited with code 1.
+[2026-03-11 18:59:19 +0700] [86966] [INFO] Booting worker with pid: 86966
+[2026-03-11 18:59:49 +0700] [78694] [CRITICAL] WORKER TIMEOUT (pid:86969)
+[2026-03-11 18:59:50 +0700] [78694] [ERROR] Worker (pid:86969) was sent SIGABRT!
+[2026-03-11 18:59:50 +0700] [86990] [INFO] Booting worker with pid: 86990
+[2026-03-11 19:16:41 +0700] [78694] [CRITICAL] WORKER TIMEOUT (pid:86966)
+[2026-03-11 19:16:41 +0700] [78694] [CRITICAL] WORKER TIMEOUT (pid:86990)
+[2026-03-11 19:16:41 +0700] [86990] [INFO] Worker exiting (pid: 86990)
+[2026-03-11 19:16:41 +0700] [86966] [INFO] Worker exiting (pid: 86966)
+[2026-03-11 19:16:42 +0700] [78694] [ERROR] Worker (pid:86990) exited with code 1
+[2026-03-11 19:16:42 +0700] [78694] [ERROR] Worker (pid:86990) exited with code 1.
+[2026-03-11 19:16:42 +0700] [78694] [ERROR] Worker (pid:86966) exited with code 1
+[2026-03-11 19:16:42 +0700] [78694] [ERROR] Worker (pid:86966) exited with code 1.
+[2026-03-11 19:16:42 +0700] [87014] [INFO] Booting worker with pid: 87014
+[2026-03-11 19:16:42 +0700] [87015] [INFO] Booting worker with pid: 87015
+[2026-03-11 19:22:10 +0700] [78694] [CRITICAL] WORKER TIMEOUT (pid:87014)
+[2026-03-11 19:22:10 +0700] [78694] [CRITICAL] WORKER TIMEOUT (pid:87015)
+[2026-03-11 19:22:10 +0700] [87014] [INFO] Worker exiting (pid: 87014)
+[2026-03-11 19:22:10 +0700] [87015] [INFO] Worker exiting (pid: 87015)
+[2026-03-11 19:22:10 +0700] [78694] [ERROR] Worker (pid:87014) exited with code 1
+[2026-03-11 19:22:10 +0700] [78694] [ERROR] Worker (pid:87014) exited with code 1.
+[2026-03-11 19:22:10 +0700] [78694] [ERROR] Worker (pid:87015) exited with code 1
+[2026-03-11 19:22:10 +0700] [78694] [ERROR] Worker (pid:87015) exited with code 1.
+[2026-03-11 19:22:10 +0700] [87029] [INFO] Booting worker with pid: 87029
+[2026-03-11 19:22:10 +0700] [87030] [INFO] Booting worker with pid: 87030
+[2026-03-11 19:58:29 +0700] [78694] [CRITICAL] WORKER TIMEOUT (pid:87029)
+[2026-03-11 19:58:29 +0700] [78694] [CRITICAL] WORKER TIMEOUT (pid:87030)
+[2026-03-11 19:58:29 +0700] [87030] [INFO] Worker exiting (pid: 87030)
+[2026-03-11 19:58:29 +0700] [87029] [INFO] Worker exiting (pid: 87029)
+[2026-03-11 19:58:29 +0700] [78694] [ERROR] Worker (pid:87029) exited with code 1
+[2026-03-11 19:58:29 +0700] [78694] [ERROR] Worker (pid:87029) exited with code 1.
+[2026-03-11 19:58:29 +0700] [78694] [ERROR] Worker (pid:87030) exited with code 1
+[2026-03-11 19:58:29 +0700] [78694] [ERROR] Worker (pid:87030) exited with code 1.
+[2026-03-11 19:58:29 +0700] [87047] [INFO] Booting worker with pid: 87047
+[2026-03-11 19:58:30 +0700] [87048] [INFO] Booting worker with pid: 87048

@@ -1,0 +1,402 @@
+[
+  {
+    "product_id": 1,
+    "product_name": "product_1",
+    "category": "beauty",
+    "base_price": 264.29,
+    "is_active": false,
+    "updated_at": "2026-03-04T04:49:51.673659+00:00"
+  },
+  {
+    "product_id": 2,
+    "product_name": "product_2",
+    "category": "beauty",
+    "base_price": 437.62,
+    "is_active": false,
+    "updated_at": "2026-03-01T21:31:22.673687+00:00"
+  },
+  {
+    "product_id": 3,
+    "product_name": "product_3",
+    "category": "home",
+    "base_price": 12.03,
+    "is_active": true,
+    "updated_at": "2026-03-08T12:39:06.673712+00:00"
+  },
+  {
+    "product_id": 4,
+    "product_name": "product_4",
+    "category": "electronics",
+    "base_price": 497.3,
+    "is_active": true,
+    "updated_at": "2026-03-10T02:21:57.673723+00:00"
+  },
+  {
+    "product_id": 5,
+    "product_name": "product_5",
+    "category": "books",
+    "base_price": 363.65,
+    "is_active": false,
+    "updated_at": "2026-03-07T06:25:03.673732+00:00"
+  },
+  {
+    "product_id": 6,
+    "product_name": "product_6",
+    "category": "home",
+    "base_price": 294.18,
+    "is_active": false,
+    "updated_at": "2026-03-06T00:41:49.673741+00:00"
+  },
+  {
+    "product_id": 7,
+    "product_name": "product_7",
+    "category": "home",
+    "base_price": 7.62,
+    "is_active": true,
+    "updated_at": "2026-03-08T12:02:43.673751+00:00"
+  },
+  {
+    "product_id": 8,
+    "product_name": "product_8",
+    "category": "fashion",
+    "base_price": 252.1,
+    "is_active": true,
+    "updated_at": "2026-03-02T10:40:11.673763+00:00"
+  },
+  {
+    "product_id": 9,
+    "product_name": "product_9",
+    "category": "books",
+    "base_price": 271.58,
+    "is_active": false,
+    "updated_at": "2026-03-06T22:51:41.673773+00:00"
+  },
+  {
+    "product_id": 10,
+    "product_name": "product_10",
+    "category": "books",
+    "base_price": 446.3,
+    "is_active": true,
+    "updated_at": "2026-03-03T18:28:33.673782+00:00"
+  },
+  {
+    "product_id": 11,
+    "product_name": "product_11",
+    "category": "electronics",
+    "base_price": 35.81,
+    "is_active": true,
+    "updated_at": "2026-03-01T19:12:00.673791+00:00"
+  },
+  {
+    "product_id": 12,
+    "product_name": "product_12",
+    "category": "fashion",
+    "base_price": 31.16,
+    "is_active": true,
+    "updated_at": "2026-03-10T08:01:04.673803+00:00"
+  },
+  {
+    "product_id": 13,
+    "product_name": "product_13",
+    "category": "books",
+    "base_price": 271.31,
+    "is_active": false,
+    "updated_at": "2026-03-10T19:29:25.673812+00:00"
+  },
+  {
+    "product_id": 14,
+    "product_name": "product_14",
+    "category": "books",
+    "base_price": 443.18,
+    "is_active": true,
+    "updated_at": "2026-03-11T02:26:55.673821+00:00"
+  },
+  {
+    "product_id": 15,
+    "product_name": "product_15",
+    "category": "electronics",
+    "base_price": 37.52,
+    "is_active": false,
+    "updated_at": "2026-03-09T13:23:49.673830+00:00"
+  },
+  {
+    "product_id": 16,
+    "product_name": "product_16",
+    "category": "beauty",
+    "base_price": 333.33,
+    "is_active": true,
+    "updated_at": "2026-03-07T07:04:45.673839+00:00"
+  },
+  {
+    "product_id": 17,
+    "product_name": "product_17",
+    "category": "books",
+    "base_price": 48.34,
+    "is_active": false,
+    "updated_at": "2026-03-10T21:52:16.673848+00:00"
+  },
+  {
+    "product_id": 18,
+    "product_name": "product_18",
+    "category": "beauty",
+    "base_price": 32.74,
+    "is_active": true,
+    "updated_at": "2026-03-10T20:57:37.673857+00:00"
+  },
+  {
+    "product_id": 19,
+    "product_name": "product_19",
+    "category": "beauty",
+    "base_price": 471.09,
+    "is_active": true,
+    "updated_at": "2026-03-06T06:01:36.673866+00:00"
+  },
+  {
+    "product_id": 20,
+    "product_name": "product_20",
+    "category": "home",
+    "base_price": 71.22,
+    "is_active": true,
+    "updated_at": "2026-03-10T08:53:26.673875+00:00"
+  },
+  {
+    "product_id": 21,
+    "product_name": "product_21",
+    "category": "home",
+    "base_price": 101.0,
+    "is_active": true,
+    "updated_at": "2026-03-05T06:21:36.673884+00:00"
+  },
+  {
+    "product_id": 22,
+    "product_name": "product_22",
+    "category": "electronics",
+    "base_price": 63.09,
+    "is_active": true,
+    "updated_at": "2026-02-28T19:56:36.673892+00:00"
+  },
+  {
+    "product_id": 23,
+    "product_name": "product_23",
+    "category": "fashion",
+    "base_price": 443.73,
+    "is_active": true,
+    "updated_at": "2026-03-03T16:52:16.673901+00:00"
+  },
+  {
+    "product_id": 24,
+    "product_name": "product_24",
+    "category": "beauty",
+    "base_price": 216.83,
+    "is_active": true,
+    "updated_at": "2026-03-09T12:40:08.673910+00:00"
+  },
+  {
+    "product_id": 25,
+    "product_name": "product_25",
+    "category": "home",
+    "base_price": 90.72,
+    "is_active": true,
+    "updated_at": "2026-03-10T02:02:09.673921+00:00"
+  },
+  {
+    "product_id": 26,
+    "product_name": "product_26",
+    "category": "books",
+    "base_price": 110.03,
+    "is_active": true,
+    "updated_at": "2026-03-09T16:25:57.673931+00:00"
+  },
+  {
+    "product_id": 27,
+    "product_name": "product_27",
+    "category": "beauty",
+    "base_price": 212.7,
+    "is_active": true,
+    "updated_at": "2026-03-05T21:15:37.673940+00:00"
+  },
+  {
+    "product_id": 28,
+    "product_name": "product_28",
+    "category": "fashion",
+    "base_price": 222.96,
+    "is_active": false,
+    "updated_at": "2026-03-03T11:14:32.673949+00:00"
+  },
+  {
+    "product_id": 29,
+    "product_name": "product_29",
+    "category": "electronics",
+    "base_price": 234.99,
+    "is_active": true,
+    "updated_at": "2026-02-28T07:32:44.673958+00:00"
+  },
+  {
+    "product_id": 30,
+    "product_name": "product_30",
+    "category": "fashion",
+    "base_price": 206.56,
+    "is_active": true,
+    "updated_at": "2026-03-07T14:31:00.673967+00:00"
+  },
+  {
+    "product_id": 31,
+    "product_name": "product_31",
+    "category": "books",
+    "base_price": 289.15,
+    "is_active": true,
+    "updated_at": "2026-03-06T14:04:19.673976+00:00"
+  },
+  {
+    "product_id": 32,
+    "product_name": "product_32",
+    "category": "books",
+    "base_price": 64.49,
+    "is_active": true,
+    "updated_at": "2026-03-02T07:40:32.673985+00:00"
+  },
+  {
+    "product_id": 33,
+    "product_name": "product_33",
+    "category": "beauty",
+    "base_price": 458.63,
+    "is_active": true,
+    "updated_at": "2026-03-06T22:17:16.673994+00:00"
+  },
+  {
+    "product_id": 34,
+    "product_name": "product_34",
+    "category": "books",
+    "base_price": 445.02,
+    "is_active": true,
+    "updated_at": "2026-03-09T05:05:39.674002+00:00"
+  },
+  {
+    "product_id": 35,
+    "product_name": "product_35",
+    "category": "electronics",
+    "base_price": 138.96,
+    "is_active": true,
+    "updated_at": "2026-03-06T03:32:54.674011+00:00"
+  },
+  {
+    "product_id": 36,
+    "product_name": "product_36",
+    "category": "beauty",
+    "base_price": 214.22,
+    "is_active": true,
+    "updated_at": "2026-03-06T04:27:52.674021+00:00"
+  },
+  {
+    "product_id": 37,
+    "product_name": "product_37",
+    "category": "beauty",
+    "base_price": 88.63,
+    "is_active": false,
+    "updated_at": "2026-03-07T00:58:47.674030+00:00"
+  },
+  {
+    "product_id": 38,
+    "product_name": "product_38",
+    "category": "beauty",
+    "base_price": 106.37,
+    "is_active": true,
+    "updated_at": "2026-03-02T18:17:51.674041+00:00"
+  },
+  {
+    "product_id": 39,
+    "product_name": "product_39",
+    "category": "beauty",
+    "base_price": 73.36,
+    "is_active": true,
+    "updated_at": "2026-03-07T03:52:26.674050+00:00"
+  },
+  {
+    "product_id": 40,
+    "product_name": "product_40",
+    "category": "electronics",
+    "base_price": 377.75,
+    "is_active": true,
+    "updated_at": "2026-03-03T02:31:35.674059+00:00"
+  },
+  {
+    "product_id": 41,
+    "product_name": "product_41",
+    "category": "beauty",
+    "base_price": 464.66,
+    "is_active": false,
+    "updated_at": "2026-03-03T17:42:01.674068+00:00"
+  },
+  {
+    "product_id": 42,
+    "product_name": "product_42",
+    "category": "beauty",
+    "base_price": 86.88,
+    "is_active": true,
+    "updated_at": "2026-03-03T12:34:56.674077+00:00"
+  },
+  {
+    "product_id": 43,
+    "product_name": "product_43",
+    "category": "fashion",
+    "base_price": 293.59,
+    "is_active": true,
+    "updated_at": "2026-03-01T06:15:50.674086+00:00"
+  },
+  {
+    "product_id": 44,
+    "product_name": "product_44",
+    "category": "fashion",
+    "base_price": 273.52,
+    "is_active": true,
+    "updated_at": "2026-03-05T20:26:37.674095+00:00"
+  },
+  {
+    "product_id": 45,
+    "product_name": "product_45",
+    "category": "electronics",
+    "base_price": 215.61,
+    "is_active": true,
+    "updated_at": "2026-03-07T17:46:21.674104+00:00"
+  },
+  {
+    "product_id": 46,
+    "product_name": "product_46",
+    "category": "fashion",
+    "base_price": 111.88,
+    "is_active": true,
+    "updated_at": "2026-03-09T11:23:36.674113+00:00"
+  },
+  {
+    "product_id": 47,
+    "product_name": "product_47",
+    "category": "beauty",
+    "base_price": 334.1,
+    "is_active": false,
+    "updated_at": "2026-03-02T11:39:18.674122+00:00"
+  },
+  {
+    "product_id": 48,
+    "product_name": "product_48",
+    "category": "books",
+    "base_price": 264.65,
+    "is_active": true,
+    "updated_at": "2026-03-06T11:31:21.674130+00:00"
+  },
+  {
+    "product_id": 49,
+    "product_name": "product_49",
+    "category": "electronics",
+    "base_price": 484.2,
+    "is_active": true,
+    "updated_at": "2026-03-07T01:25:35.674139+00:00"
+  },
+  {
+    "product_id": 50,
+    "product_name": "product_50",
+    "category": "fashion",
+    "base_price": 439.05,
+    "is_active": true,
+    "updated_at": "2026-03-05T18:24:19.674150+00:00"
+  }
+]

@@ -1,0 +1,15 @@
+project_name: ecommerce-lakehouse
+
+paths:
+  raw_orders: data/raw/orders
+  raw_clickstream: data/raw/clickstream
+  raw_products: data/raw/products
+  bronze: data/bronze
+  silver: data/silver
+  gold: data/gold
+  state: state
+
+quality:
+  max_null_ratio_customer_email: 0.05
+  max_duplicate_order_ratio: 0.01
+  fail_on_referential_errors: true
